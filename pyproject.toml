@@ -1,0 +1,22 @@
+[project]
+name = "apache-spark"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "Aakrit Neupane", email = "aakritneupane53@gmail.com" }
+]
+requires-python = ">=3.14"
+dependencies = [
+    "delta-spark>=4.5.0",
+    "ipykernel>=7.4.0",
+    "jupyter>=1.1.1",
+    "pyspark>=4.3.0",
+]
+
+[project.scripts]
+apache-spark = "apache_spark:main"
+
+[build-system]
+requires = ["uv_build>=0.13.7,<0.14.0"]
+build-backend = "uv_build"
