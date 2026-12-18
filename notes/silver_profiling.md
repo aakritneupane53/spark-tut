@@ -1,7 +1,7 @@
 # Silver Profiling Log
 
 Results of profiling the bronze `stg_` tables. Use this file to validate the `tmp_` tables later.
-Notebook: `src/notebooks/02_profiling_ingestion.ipynb`
+Notebook: `src/notebooks/bronze/02_profiling_ingestion.ipynb`
 
 ## 1. Duplicates (profiled 2026-12-18)
 
